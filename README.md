@@ -1,5 +1,3 @@
-# Austin-Airbnb-Host-Pricing-Strategy-Analytics
-```markdown
 # Austin Airbnb Host Pricing Strategy & Analytics
 
 Which Austin Airbnb hosts should receive pricing guidance first? I identified 318 open listings with zero estimated annual revenue whose nightly rates were above comparable active listings. Their median price premium was **71%**, making their hosts a priority group for testing pricing guidance.
@@ -52,4 +50,3 @@ The SQL simulation assigned 12 of the 24 listings to a price-increase group and 
 | [idle_opportunity_athena.sql](sql/idle_opportunity_athena.sql) | Run the host segmentation in Athena. Its approximate medians can produce slightly different counts. |
 | [austin_pricing_pilot.sql](sql/austin_pricing_pilot.sql) | Select the 24-host simulation group and model price increases against baseline demand. |
 | [austin_seasonal_pricing_pilot.sql](sql/austin_seasonal_pricing_pilot.sql) | Adjust demand for December and calculate the break-even booking decline. Run after the pilot selection script in the same SQLite session. |
-```
